@@ -14,8 +14,9 @@ public final class SeasonTaskService {
 
     public void progress(Player player, String type, String target, int amount) {
         String seasonId = plugin.getSeasonManager().getCurrentSeasonId();
+        String progressKey = plugin.getSeasonManager().getCurrentProgressKey();
         ConfigurationSection season = plugin.getSeasonManager().getCurrentSeason();
-        if (seasonId == null || season == null || amount <= 0) {
+        if (seasonId == null || progressKey == null || season == null || amount <= 0) {
             return;
         }
 
@@ -43,7 +44,7 @@ public final class SeasonTaskService {
             int goal = Math.max(1, task.getInt("amount", 1));
             int reward = Math.max(0, task.getInt("tokens", 0));
             boolean completed = plugin.getPlayerDataStore().addProgress(
-                    player.getUniqueId(), seasonId, taskId, amount, goal, reward);
+                    player.getUniqueId(), progressKey, taskId, amount, goal, reward);
 
             if (completed) {
                 String taskName = plugin.color(task.getString("name", taskId));

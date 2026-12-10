@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>pl.berrysmp</groupId>
     <artifactId>BerrySeasons</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <name>BerrySeasons</name>
     <description>Seasonal events plugin for BerrySMP</description>
     <properties>
@@ -27,7 +27,7 @@
         </dependency>
     </dependencies>
     <build>
-        <finalName>BerrySeasons-1.0.0</finalName>
+        <finalName>BerrySeasons-1.0.1</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

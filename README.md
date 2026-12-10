@@ -1,4 +1,4 @@
-# BerrySeasons 1.0.0
+# BerrySeasons 1.0.1
 
 Seasonal events plugin for **Paper 1.21.11** and **Java 21**.
 
@@ -10,6 +10,7 @@ Seasonal events plugin for **Paper 1.21.11** and **Java 21**.
 - BerryTokens awarded for completed missions.
 - Event shop with configurable console-command rewards.
 - Player progress and tokens saved in players.yml.
+- Missions reset separately for each seasonal year, so rewards can be earned again next year.
 - Events, dates, missions and rewards configured in seasons.yml.
 
 ## Commands
@@ -36,7 +37,7 @@ Seasonal events plugin for **Paper 1.21.11** and **Java 21**.
 Dates use MM-dd. A season whose start date is later than its end date correctly crosses New Year.
 
 ## Installation
-1. Download BerrySeasons-1.0.0.jar from the GitHub Actions artifact.
+1. Download BerrySeasons-1.0.1.jar from the GitHub Actions artifact.
 2. Stop the server and put the JAR into the plugins folder.
 3. Start the server once to generate the configuration files.
 4. Customize plugins/BerrySeasons/seasons.yml.

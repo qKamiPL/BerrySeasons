@@ -44,7 +44,7 @@ public final class BerrySeasonsPlugin extends JavaPlugin {
         Bukkit.getScheduler().runTaskTimer(this, playerDataStore::save,
                 saveTicks, saveTicks);
 
-        getLogger().info("BerrySeasons 1.0.0 enabled.");
+        getLogger().info("BerrySeasons 1.0.1 enabled.");
         seasonManager.refreshAutomaticSeason();
     }
 

@@ -35,7 +35,11 @@ public final class SeasonManager {
     }
 
     public void refreshAutomaticSeason() {
-        if (manualMode || !plugin.getConfig().getBoolean("settings.auto-schedule", true)) {
+        if (manualMode) {
+            return;
+        }
+        if (!plugin.getConfig().getBoolean("settings.auto-schedule", true)) {
+            currentSeasonId = null;
             return;
         }
 
@@ -77,6 +81,25 @@ public final class SeasonManager {
         int day = Integer.parseInt(parts[1]);
         LocalDate.of(2000, month, day);
         return month * 100 + day;
+    }
+
+    public String getCurrentProgressKey() {
+        if (currentSeasonId == null) {
+            return null;
+        }
+
+        LocalDate today = LocalDate.now();
+        ConfigurationSection section = getCurrentSeason();
+        try {
+            int start = toMonthDay(section.getString("start", ""));
+            int end = toMonthDay(section.getString("end", ""));
+            int current = today.getMonthValue() * 100 + today.getDayOfMonth();
+            int seasonYear = start > end && current <= end
+                    ? today.getYear() - 1 : today.getYear();
+            return currentSeasonId + "-" + seasonYear;
+        } catch (RuntimeException exception) {
+            return currentSeasonId + "-" + today.getYear();
+        }
     }
 
     public boolean startManually(String id) {

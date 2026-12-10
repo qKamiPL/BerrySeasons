@@ -32,6 +32,7 @@ public final class SeasonMenu implements Listener {
 
     public void openMain(Player player) {
         String seasonId = plugin.getSeasonManager().getCurrentSeasonId();
+        String progressKey = plugin.getSeasonManager().getCurrentProgressKey();
         ConfigurationSection season = plugin.getSeasonManager().getCurrentSeason();
         SeasonMenuHolder holder = new SeasonMenuHolder(SeasonMenuHolder.MenuType.MAIN, seasonId);
         String title = season == null ? "&8BerrySeasons"
@@ -65,7 +66,7 @@ public final class SeasonMenu implements Listener {
                     }
                     int goal = Math.max(1, task.getInt("amount", 1));
                     int progress = Math.min(goal, plugin.getPlayerDataStore().getProgress(
-                            player.getUniqueId(), seasonId, taskId));
+                            player.getUniqueId(), progressKey, taskId));
                     int tokens = task.getInt("tokens", 0);
                     boolean complete = progress >= goal;
                     List<String> taskLore = new ArrayList<>();
