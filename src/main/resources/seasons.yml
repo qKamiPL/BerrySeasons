@@ -1,0 +1,195 @@
+# Dates use MM-dd. A range such as 12-01 -> 01-07 crosses New Year.
+# Easter moves each year, so adjust its date range when needed.
+seasons:
+  christmas:
+    name: "&c&lChristmas Season"
+    icon: "SNOWBALL"
+    start: "12-01"
+    end: "01-07"
+    description: "&7Winter quests, festive rewards and holiday surprises."
+    tasks:
+      snow_collector:
+        name: "&fSnow Collector"
+        icon: "SNOW_BLOCK"
+        type: "BREAK_BLOCK"
+        target: "SNOW_BLOCK"
+        amount: 32
+        tokens: 15
+      zombie_hunter:
+        name: "&cWinter Hunter"
+        icon: "IRON_SWORD"
+        type: "KILL_ENTITY"
+        target: "ZOMBIE"
+        amount: 10
+        tokens: 20
+      winter_fisher:
+        name: "&bFrozen Waters"
+        icon: "FISHING_ROD"
+        type: "FISH"
+        target: "ANY"
+        amount: 5
+        tokens: 15
+    shop:
+      snow_key:
+        name: "&bWinter Gift"
+        icon: "TRIPWIRE_HOOK"
+        lore:
+          - "&7A little seasonal present."
+          - "&ePrice: 40 BerryTokens"
+        price: 40
+        commands:
+          - "give {player} diamond 2"
+      golden_apple:
+        name: "&6Golden Apple"
+        icon: "GOLDEN_APPLE"
+        lore:
+          - "&7A useful winter treat."
+          - "&ePrice: 25 BerryTokens"
+        price: 25
+        commands:
+          - "give {player} golden_apple 1"
+
+  easter:
+    name: "&d&lEaster Season"
+    icon: "EGG"
+    start: "03-15"
+    end: "04-25"
+    description: "&7Find spring surprises and complete Easter missions."
+    tasks:
+      carrot_harvest:
+        name: "&6Carrot Harvest"
+        icon: "CARROT"
+        type: "BREAK_BLOCK"
+        target: "CARROTS"
+        amount: 24
+        tokens: 15
+      bunny_hunter:
+        name: "&dBunny Watch"
+        icon: "RABBIT_FOOT"
+        type: "KILL_ENTITY"
+        target: "RABBIT"
+        amount: 3
+        tokens: 20
+      spring_fisher:
+        name: "&bSpring Fishing"
+        icon: "FISHING_ROD"
+        type: "FISH"
+        target: "ANY"
+        amount: 5
+        tokens: 15
+    shop:
+      egg_bundle:
+        name: "&dEaster Surprise"
+        icon: "EGG"
+        lore:
+          - "&7A colorful seasonal surprise."
+          - "&ePrice: 35 BerryTokens"
+        price: 35
+        commands:
+          - "give {player} emerald 8"
+      experience:
+        name: "&aSpring Experience"
+        icon: "EXPERIENCE_BOTTLE"
+        lore:
+          - "&7A bundle of experience bottles."
+          - "&ePrice: 20 BerryTokens"
+        price: 20
+        commands:
+          - "give {player} experience_bottle 16"
+
+  summer:
+    name: "&e&lSummer Season"
+    icon: "SUNFLOWER"
+    start: "06-01"
+    end: "08-31"
+    description: "&7Enjoy the sunshine, explore and earn summer rewards."
+    tasks:
+      sand_digger:
+        name: "&eBeach Builder"
+        icon: "SAND"
+        type: "BREAK_BLOCK"
+        target: "SAND"
+        amount: 64
+        tokens: 15
+      drowned_hunter:
+        name: "&bDeep Sea Hunter"
+        icon: "TRIDENT"
+        type: "KILL_ENTITY"
+        target: "DROWNED"
+        amount: 8
+        tokens: 20
+      summer_fisher:
+        name: "&bOcean Catch"
+        icon: "TROPICAL_FISH"
+        type: "FISH"
+        target: "ANY"
+        amount: 10
+        tokens: 20
+    shop:
+      beach_bundle:
+        name: "&eBeach Bundle"
+        icon: "TROPICAL_FISH"
+        lore:
+          - "&7A summer-themed reward."
+          - "&ePrice: 35 BerryTokens"
+        price: 35
+        commands:
+          - "give {player} diamond 1"
+          - "give {player} cooked_beef 16"
+      golden_carrot:
+        name: "&6Golden Carrots"
+        icon: "GOLDEN_CARROT"
+        lore:
+          - "&7A tasty stack for your journey."
+          - "&ePrice: 25 BerryTokens"
+        price: 25
+        commands:
+          - "give {player} golden_carrot 8"
+
+  halloween:
+    name: "&5&lHalloween Season"
+    icon: "CARVED_PUMPKIN"
+    start: "10-01"
+    end: "10-31"
+    description: "&7Spooky missions, pumpkin hunting and special treats."
+    tasks:
+      pumpkin_collector:
+        name: "&6Pumpkin Collector"
+        icon: "PUMPKIN"
+        type: "BREAK_BLOCK"
+        target: "PUMPKIN"
+        amount: 20
+        tokens: 15
+      skeleton_hunter:
+        name: "&5Night Hunter"
+        icon: "BONE"
+        type: "KILL_ENTITY"
+        target: "SKELETON"
+        amount: 15
+        tokens: 20
+      spooky_minutes:
+        name: "&dStay a While"
+        icon: "CLOCK"
+        type: "PLAY_TIME"
+        target: "ANY"
+        amount: 30
+        tokens: 20
+    shop:
+      spooky_bundle:
+        name: "&5Spooky Treat"
+        icon: "JACK_O_LANTERN"
+        lore:
+          - "&7A mysterious Halloween reward."
+          - "&ePrice: 40 BerryTokens"
+        price: 40
+        commands:
+          - "give {player} golden_apple 2"
+      candy:
+        name: "&dHalloween Candy"
+        icon: "COOKIE"
+        lore:
+          - "&7A sweet seasonal snack."
+          - "&ePrice: 15 BerryTokens"
+        price: 15
+        commands:
+          - "give {player} cookie 16"

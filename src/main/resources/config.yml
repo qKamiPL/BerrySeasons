@@ -1,0 +1,18 @@
+settings:
+  auto-schedule: true
+  schedule-check-seconds: 60
+  storage-save-minutes: 5
+  completion-sound: true
+
+messages:
+  prefix: "&8[&dBerrySeasons&8] "
+  no-active-season: "&cThere is no active seasonal event right now."
+  no-permission: "&cYou do not have permission to do that."
+  reloaded: "&aBerrySeasons configuration reloaded."
+  season-started: "&aYou manually activated &e{season}&a."
+  season-stopped: "&cSeasonal events were manually disabled."
+  auto-enabled: "&aAutomatic season scheduling has been enabled."
+  invalid-season: "&cUnknown season. Available: &e{seasons}"
+  mission-complete: "&aMission completed: &e{task} &8(+{tokens} BerryTokens)"
+  not-enough-tokens: "&cYou need {price} BerryTokens for this reward."
+  reward-bought: "&aYou bought &e{reward}&a for &e{price} BerryTokens."
